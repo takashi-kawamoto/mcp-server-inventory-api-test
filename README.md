@@ -358,21 +358,3 @@ Response:
 ```
 422 Validation Error
 ```
-
----
-
-# 今後の拡張案
-
-- 商品登録API追加
-- 商品削除API追加
-- SQLAlchemyへの移行
-- DBマイグレーション導入
-- 認証機能追加
-- MCP Server化
-- LLMからの商品検索・更新操作対応
-
----
-
-# License
-
-MIT License
